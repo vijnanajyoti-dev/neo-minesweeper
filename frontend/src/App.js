@@ -10,6 +10,7 @@ import { BottomControls } from '@/components/game/BottomControls';
 import { Leaderboard } from '@/components/game/Leaderboard';
 import { StatsModal } from '@/components/game/StatsModal';
 import adManager from '@/utils/adManager';
+import { Analytics } from '@vercel/analytics/react';
 
 const GameContent = () => {
   const { gameStatus, startNewGame, theme } = useGame();
@@ -105,6 +106,7 @@ function App() {
       <GameProvider>
         <GameContent />
       </GameProvider>
+      <Analytics />
     </div>
   );
 }
